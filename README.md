@@ -31,8 +31,7 @@
 | `dict-tool-jdk11.jar` | JDK 11 或以上 | Windows / macOS / Linux |
 
 > 推荐优先下载 JDK11+ 版本，显示效果更佳
->
-> 没有安装 Java？点此下载：https://adoptium.net/
+
 
 ---
 
